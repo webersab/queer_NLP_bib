@@ -77,6 +77,8 @@ Arjun Subramonian, Vagrant Gautam, Preethi Seshadri, Dietrich Klakow, Kai-Wei Ch
 
 Greta Damo, Alessandra Teresa Cignarella, Tommaso Caselli, Viviana Patti, and Debora Nozza. 2025. <a href="https://aclanthology.org/2025.woah-1.11/"><u>HODIAT: A Dataset for Detecting Homotransphobic Hate Speech in Italian with Aggressiveness and Target Annotation.</u></a> In _Proceedings of the The 9th Workshop on Online Abuse and Harms (WOAH)_, pages 124–135, Vienna, Austria. Association for Computational Linguistics.
 
+Sabine Weber and Andrew McLeod. 2026. <a href="https://doi.org/10.1145/3805689.3806752"><u>Sounds Queer: Representation of LGBTQIA Identities in AI-generated Songs.</u></a> In _Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency (FAccT '26)_, pages 4375–4394, New York, NY, USA. Association for Computing Machinery
+
 ## Gender Bias Including Nonbinary Genders
 Rachel Rudinger, Jason Naradowsky, Brian Leonard, and Benjamin Van Durme. 2018. <a href="https://aclanthology.org/N18-2002/"><u>Gender Bias in Coreference Resolution.</u></a> In _Proceedings of the 2018 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 2 (Short Papers)_, pages 8–14, New Orleans, LA, USA. Association for Computational Linguistics.
 
@@ -178,6 +180,12 @@ Farhan Samir, Chan Young Park, Anjalie Field, Vered Shwartz, and Yulia Tsvetkov.
 
 Mika Hämäläinen. 2025. <a href="https://aclanthology.org/2025.queerinai-main.1/"><u>Studying the Representation of the LGBTQ+ Community in RuPaul’s Drag Race with LLM-Based Topic Modeling.</u></a> In _Proceedings of the Queer in AI Workshop at NAACL 2025_, pages 1–5, Albuquerque, NM, USA (Hybrid). Association for Computational Linguistics.
 
+Andrés Castillo and Inmaculada Concepción Pineda-Hernández. 2026. <a href="https://hdl.handle.net/10630/47654"><u>The fluidity of ‘Queer’: tracing semantic shift in shaping identity and social change.</u></a> Presented at AESLA 43: Lengua, variación e identidad: dinámicas lingüísticas para representar la sociedad.
+
+Anthony Senanu Agbeve, Celestin Niyomugabo, Celestin Hakizimana, Daniel Yaw Fiaveh, Amanda Yad-El Ugboji, Caroline Pukall and Martina Anto-Ocrah. 2026. <a href="ttps://infodemiology.jmir.org/2026/1/e91422"><u>Social Media Reactions to Sex Toy Criminalization in Ghana: Cross-Sectional Sentiment and Text Network Analysis.</u></a> JMIR Infodemiology, 6:e91422.
+
+S. Jayasaranya, Sakshi Sahu, Sraddha Rathore, Jebin David, Lordson Lordson and Manya K. 2026. <a href="https://doi.org/10.1109/ICACT70625.2026.11748703"><u>Constitutional Embedding for Predictive Analysis of Matrimonial Rights in Queer Communities.</u></a> In _Proceedings of the International Conference on Advanced Computing Technologies (ICACT)_, pages 1–6, Kathmandu, Nepal.
+
 ## POS Tagging
 Henrik Björklund and Hannah Devinney. 2023. <a href="https://aclanthology.org/2023.ltedi-1.8"><u>Computer, enhence: POS-tagging improvements for nonbinary pronoun use in Swedish.</u></a> In _Proceedings of the Third Workshop on Language Technology for Equality, Diversity and Inclusion_, pages 54–61, Varna, Bulgaria. INCOMA Ltd., Shoumen, Bulgaria.
 
@@ -257,6 +265,8 @@ Marcos Barbosa, Carlos Arcila, and Patricia Sánchez-Holgado. 2025. <a href="htt
 Francesca Lameiro, Lavinia Dunagan, Dallas Card, Eric Gilbert, and Oliver Haimson. 2025. <a href="https://dl.acm.org/doi/10.1145/3715275.3732095#fn3"><u>TIDEs: A Transgender and Nonbinary Community-Labeled Dataset and Model for Transphobia Identification in Digital Environments.</u></a> In _Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency (FAccT '25)_, pages 1411–1423, Athens, Greece. Association for Computing Machinery.
 
 Anna Talas and Alice Hutchings. 2025. <a href="https://aclanthology.org/2025.woah-1.12/"><u>Beyond the Binary: Analysing Transphobic Hate and Harassment Online.</u></a> In _Proceedings of the The 9th Workshop on Online Abuse and Harms (WOAH)_, pages 136–152, Vienna, Austria. Association for Computational Linguistics.
+
+Melina Morch and Daniel Braun. 2026. <a href="https://aclanthology.org/2026.emnlp-main.2245/"><u>Evaluating and Mitigating Anti-LGBTQ Biases in German and Multilingual Language Models.</u></a> In _Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing_, pages 51072–51087, Budapest, Hungary. Association for Computational Linguistics.
 
 Shared tasks papers: [LTEDI22](#ltedi22), [LTEDI23](#ltedi23), [LTEDI24](#ltedi24), [LTEDI25](#ltedi25), [HOMO-MEX23](#homomex23), [HOMO-MEX24](#homomex24), [HOPE23](#hope23), [HOPE24](#hope24), [HOMO-LAT25](#homolat25), [HODI23](#hodi23), [MultiPRIDE26](#multipride26), [LTEDI26: Task 1](#ltedi26-1), [LTEDI26: Task 2](#ltedi26-2)
 
